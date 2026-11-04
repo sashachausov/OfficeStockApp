@@ -1,0 +1,20 @@
+src/OfficeStockApp/OfficeStockApp.csproj
+## Ignore Visual Studio temporaly files
+.vs/
+bin/
+obj/
+
+## Rider
+.idea/
+
+## User-specific files
+*.user
+*.suo
+
+## Build results
+*.dll
+*.exe
+*.pdb
+
+## VS Code files for those working on multiple tools
+*.vscode/
